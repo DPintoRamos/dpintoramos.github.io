@@ -1,0 +1,107 @@
+/* The research index groups papers by scientific mechanism, not by publication. */
+.research-page-intro {
+  padding-bottom: 1.7rem;
+}
+.research-aim {
+  font: 400 clamp(1.1rem, 1.7vw, 1.3rem)/1.6 Georgia, serif;
+  max-width: 78ch;
+  margin: 0 0 1.4rem;
+  scroll-margin-top: 105px;
+}
+.topic-index {
+  scroll-margin-top: 105px;
+  padding-block: 1.6rem 2.7rem;
+}
+.topic-index-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1.6rem;
+  margin-bottom: 1rem;
+}
+.topic-index-heading h2 {
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+}
+.topic-index-heading a {
+  font-size: .8rem;
+  white-space: initial;
+  text-underline-offset: 4px;
+}
+.topic-index-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.topic-index-card {
+  min-width: 0;
+  padding: 1.5rem 1.8rem 1.6rem 0;
+}
+.topic-index-card:nth-child(even) {
+  padding-right: 0;
+  padding-left: 1.8rem;
+  border-left: 1px solid var(--line);
+}
+.topic-index-card:nth-child(n+3) {
+  border-top: 1px solid var(--line);
+}
+.topic-index-card h3 {
+  margin: 0 0 .65rem;
+  color: var(--ink);
+  font: 400 clamp(1.23rem, 2.35vw, 1.6rem)/1.24 Georgia, serif;
+  letter-spacing: -.022em;
+}
+.topic-index-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.topic-index-card h3 a:hover,
+.topic-index-card h3 a:focus-visible {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.topic-index-card h3 span {
+  color: var(--green);
+  display: inline-block;
+  font-family: "Avenir Next", Avenir, sans-serif;
+  font-size: .8em;
+  font-weight: 400;
+}
+.topic-index-card p {
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 52ch;
+}
+.publication-topics {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .22rem .65rem;
+  color: var(--muted);
+  font-size: .74rem;
+  line-height: 1.6;
+  margin: .42rem 0 0;
+}
+.publication-topics a {
+  text-underline-offset: 3px;
+}
+@media (max-width: 650px) {
+  .topic-index {
+    padding-block: 1rem 1.9rem;
+  }
+  .topic-index-grid {
+    grid-template-columns: 1fr;
+  }
+  .topic-index-card,
+  .topic-index-card:nth-child(even) {
+    border-left: 0;
+    padding: 1.15rem 0 1.2rem;
+  }
+  .topic-index-card:nth-child(n+2) {
+    border-top: 1px solid var(--line);
+  }
+}

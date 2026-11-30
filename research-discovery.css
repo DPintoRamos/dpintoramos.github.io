@@ -1,0 +1,41 @@
+/* Lighter document-level links to source papers and stand-alone models. */
+.ibm-discovery-link {
+  margin: 0 auto 1rem;
+  max-width: 1000px;
+  color: var(--muted);
+  font-size: .82rem;
+}
+.model-reference-block {
+  border-top: 1px solid var(--line);
+  margin-top: 1.5rem;
+  padding: 1.25rem 0 0;
+}
+.model-reference-block .entry-meta {
+  margin-bottom: .8rem;
+}
+.model-reference-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.65;
+}
+.model-reference-links li {
+  min-width: 0;
+}
+.model-reference-links li div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .9rem;
+  font-size: .75rem;
+}
+@media (max-width: 650px) {
+  .model-reference-links {
+    grid-template-columns: 1fr;
+    gap: .85rem;
+  }
+}

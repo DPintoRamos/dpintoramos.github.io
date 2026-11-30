@@ -2,15 +2,61 @@
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#24584b">
-  <title>Individuals &amp; patterns | David Pinto Ramos</title>
+  <title>Individual-based model of spatial pattern formation | David Pinto Ramos</title>
+  <meta name="description" content="Explore an interactive individual-based model of spatial pattern formation through birth, dispersal, pairwise competition and higher-order interactions.">
   <link rel="canonical" href="https://dpintoramos.github.io/ibm/index.html">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dpintoramos.github.io/ibm/index.html">
+  <meta property="og:site_name" content="David Pinto Ramos">
+  <meta property="og:title" content="Individual-based model of spatial pattern formation | David Pinto Ramos">
+  <meta property="og:description" content="Explore an interactive individual-based model of spatial pattern formation through birth, dispersal, pairwise competition and higher-order interactions.">
+  <meta property="og:image" content="https://dpintoramos.github.io/assets/simulations/physica-d-kernel-poster.webp">
+  <meta property="og:image:alt" content="Still from the Physica D individual-based model film">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Individual-based model of spatial pattern formation | David Pinto Ramos">
+  <meta name="twitter:description" content="Explore an interactive individual-based model of spatial pattern formation through birth, dispersal, pairwise competition and higher-order interactions.">
+  <meta name="twitter:image" content="https://dpintoramos.github.io/assets/simulations/physica-d-kernel-poster.webp">
+  <meta name="twitter:image:alt" content="Still from the Physica D individual-based model film">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://dpintoramos.github.io/ibm/index.html#webpage",
+    "url": "https://dpintoramos.github.io/ibm/index.html",
+    "name": "Individual-based model of spatial pattern formation",
+    "description": "Explore an interactive individual-based model of spatial pattern formation through birth, dispersal, pairwise competition and higher-order interactions.",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "David Pinto Ramos",
+      "url": "https://dpintoramos.github.io/"
+    },
+    "about": [
+      {"@type": "Thing", "name": "Individual-based models"},
+      {"@type": "Thing", "name": "Spatial pattern formation"},
+      {"@type": "Thing", "name": "Higher-order competition"}
+    ],
+    "citation": [
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Spatial moment dynamics and biomass density equations provide complementary, yet limited, descriptions of pattern formation in individual-based simulations",
+        "url": "https://doi.org/10.1016/j.physd.2025.134703"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Higher-Order Competition as a Minimal Mechanism for Spatial Pattern Diversity in Population Dynamics",
+        "url": "https://arxiv.org/abs/2609.29725"
+      }
+    ]
+  }
+  </script>
   <script>document.documentElement.classList.toggle('embedded',new URLSearchParams(location.search).has('embedded'));</script>
   <link rel="stylesheet" href="ibm.css?v=3"><script defer src="app.js?v=5"></script>
 </head><body>
   <header class="masthead"><a class="wordmark" href="../index.html">David Pinto Ramos <span aria-hidden="true">●</span></a><a href="../research.html#physica-d">← Back to Research</a></header>
   <main class="ibm-shell">
-    <div class="page-heading"><p class="eyebrow">Individual-based dynamics · Physica D &amp; HOI</p><h1>Individuals.<br>Collective patterns.</h1><p>Birth, dispersal and competition, one individual at a time. Change the interactions and watch the population find its own spatial organisation.</p></div>
+    <div class="page-heading"><p class="eyebrow">Individual-based dynamics · Physica D &amp; HOI</p><h1>Individuals.<br>Collective patterns.</h1><p>Explore an individual-based model of spatial pattern formation through birth, dispersal and competition, based on our studies in <a href="https://doi.org/10.1016/j.physd.2025.134703" target="_blank" rel="noopener">Physica D</a> and on <a href="https://arxiv.org/abs/2609.29725" target="_blank" rel="noopener">higher-order competition</a>.</p></div>
     <div class="embed-heading"><p class="eyebrow">Try the model</p><h2>Your turn.</h2><a href="./index.html" target="_blank" rel="noopener">Open a larger view ↗</a></div>
     <div class="parameter-presets">
       <div class="preset-buttons" role="group" aria-label="Parameter presets" aria-describedby="preset-hint">
@@ -67,8 +113,8 @@
       <p><strong>Physica D · Patterns</strong> uses r<sub>c</sub> = 2.2, <i>s</i> = 0.15 and <i>b</i> = 3.05 from the article’s ordered cluster example, with HOI off. Both presets approximate the published disk-shaped pairwise kernel with the same steep super-Gaussian, <i>p</i> = 128.</p>
       <p><strong>HOI · browser</strong> uses the study’s r<sub>c</sub> = 1.25, r<sub>h.o.</sub> = 0.0625 and <i>s</i> = 0.05, with <i>b</i> = 50 and <i>b</i>γ = 0.025 for exploration at lower population. Figure 1 of the preprint uses <i>b</i> = 1920. The pattern regimes at the browser settings need separate validation.</p>
       <p>Reset starts with 1,098 random individuals at your selected rates. At zero HOI, increasing <i>b</i> raises the homogeneous population scale, 400(<i>b</i> − <i>d</i>). Larger populations can advance more slowly.</p>
-      <p><a href="https://doi.org/10.1016/j.physd.2025.134703" target="_blank" rel="noopener">Surendran, Pinto-Ramos, Menezes &amp; Martinez-Garcia · Physica D (2025) ↗</a></p>
-      <p><a href="https://arxiv.org/abs/2609.29725" target="_blank" rel="noopener">Pinto-Ramos, Surendran &amp; Martinez-Garcia · Higher-order competition ↗</a></p>
+      <p>Surendran, Pinto-Ramos, Menezes &amp; Martinez-Garcia (2025). <a href="https://doi.org/10.1016/j.physd.2025.134703" target="_blank" rel="noopener">Spatial moment dynamics and biomass density equations provide complementary, yet limited, descriptions of pattern formation in individual-based simulations</a>. <i>Physica D: Nonlinear Phenomena</i>.</p>
+      <p>Pinto-Ramos, Surendran &amp; Martinez-Garcia (2026). <a href="https://arxiv.org/abs/2609.29725" target="_blank" rel="noopener">Higher-Order Competition as a Minimal Mechanism for Spatial Pattern Diversity in Population Dynamics</a>. arXiv:2609.29725. <a href="https://github.com/DPintoRamos/HOI_Competing_Populations">Source code for the preprint ↗</a></p>
     </div></details>
   </main>
 </body></html>

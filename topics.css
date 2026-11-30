@@ -1,0 +1,33 @@
+/* Topic pages use the existing publication and simulation components. */
+.topic-page{padding-block:3rem 4rem}
+.topic-hero{max-width:900px;margin-bottom:2.4rem}
+.topic-back{margin-bottom:1.5rem;display:inline-block;font-size:.8rem}
+.topic-hero .eyebrow{margin-bottom:.8rem}
+.topic-hero h1{font-size:clamp(2.5rem,4.5vw,4.3rem);line-height:1.13;margin:.65rem 0 1.35rem}
+.topic-summary{font:400 clamp(1.1rem,1.7vw,1.3rem)/1.55 Georgia,serif;max-width:68ch;margin:0 0 1.4rem}
+.topic-jumps{display:flex;flex-wrap:wrap;gap:.6rem 1.35rem;font-size:.83rem;margin-top:1.4rem}
+.topic-mechanisms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 3rem;padding:2rem 0;border-block:1px solid var(--line)}
+.topic-mechanisms h2{font-size:clamp(1.45rem,2.2vw,1.85rem);line-height:1.25;margin:0 0 .7rem}
+.topic-mechanisms p{font-size:.96rem;line-height:1.75;color:var(--muted);margin:0}
+.topic-section{padding-block:2.8rem;border-bottom:1px solid var(--line);scroll-margin-top:95px}
+.topic-section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:1.75rem;flex-wrap:wrap}
+.topic-section-head h2{font-size:clamp(2rem,3.3vw,2.8rem);margin:0}
+.topic-section-head .eyebrow{margin-bottom:.55rem}
+.topic-section-head p:not(.eyebrow){font-size:.86rem;color:var(--muted);max-width:42ch;margin:0}
+.topic-models{margin-top:0;padding-top:0;border-top:0}
+.topic-model-list{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;font-size:.8rem;margin:.5rem 0 1.3rem}
+.topic-model-list a{display:inline-block}
+.topic-reference{padding:1.25rem 0;border-top:1px solid var(--line);max-width:980px}
+.topic-reference:first-child{padding-top:.5rem;border-top:0}
+.topic-reference .publication-citation{font-size:.93rem;line-height:1.7;margin:0}
+.topic-reference .topic-paper-note{font-size:.83rem;color:var(--muted);line-height:1.65;margin:.55rem 0 .5rem;max-width:85ch}
+.topic-reference .publication-links{margin-top:.5rem}
+.topic-related{padding-block:2.2rem 0}
+.topic-related h2{font-size:1.65rem;margin-bottom:1rem}
+.topic-related ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 2rem;list-style:none;padding:0;margin:0}
+.topic-related li a{display:inline-block;font-size:.92rem;line-height:1.55}
+@media(max-width:680px){.topic-page{padding-block:2rem 3rem}.topic-hero{margin-bottom:1.6rem}.topic-mechanisms,.topic-related ul{grid-template-columns:1fr;gap:1.4rem}.topic-section{padding-block:2rem}.topic-section-head{align-items:start}.topic-section-head h2{font-size:2rem}}
+
+/* A topic with three sections uses the complete last row. */
+.topic-mechanisms-three > section:last-child{grid-column:1/-1}
+.topic-mechanisms-three > section:last-child p{max-width:105ch}
